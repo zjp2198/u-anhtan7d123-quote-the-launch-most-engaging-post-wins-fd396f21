@@ -1,0 +1,1 @@
+Ship scared, fix it live, let strangers break it in public — that's not a launch strategy, that's the whole point of launching. Now your turn: quote this with what you shipped. #LaunchPost makefun-winter-melody-doorway
